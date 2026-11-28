@@ -1,0 +1,23 @@
+# Secrets et fichiers locaux
+.env
+*.key
+*.pem
+id_rsa
+id_ed25519
+credentials*
+secrets*
+
+# Fichiers VirtualBox / disques virtuels
+*.vdi
+*.vbox
+*.vbox-prev
+*.vmdk
+*.vhd
+*.ova
+*.ovf
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
